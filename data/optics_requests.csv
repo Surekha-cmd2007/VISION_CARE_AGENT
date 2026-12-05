@@ -1,0 +1,10 @@
+type,name,phone,item,service,lens_type,power,date,time_slot,total
+appointment,Surekha,7993527464,,Prescription Spectacles,,,5-Dec,11:30 AM,
+order,Neha,7993527464,Prescription Spectacles,,Single Vision,0.5,4-Dec,10:00 AM,2000
+order,Neha,7993527464,Prescription Spectacles,,Single Vision,0.5,4-Dec,10:00 AM,2000
+appointment,Aruna,7994537665,,Eye Testing,,,6 Dec,10 AM,
+appointment,Aruna,7994537665,,Eye Testing,,,2026-12-06,10:00 AM,
+order,Neha,123456789,Lenses Only,,Single Vision,0.5,7 Dec 2026,11 am,800
+appointment,Aruna,7994537665,,Eye Testing,,,6 Dec,10 am,
+order,Fathu,3455677890,Sunglasses,,Not Applicable,Not Applicable,Dec 8,10 am,1500
+appointment,Rama,982456789,,Contact Lenses,,,2026-12-05,1:00 PM,
